@@ -1,7 +1,8 @@
 <?php
 /**
  * Admin-specific functions for brro-flex-theme
- * Project-specific admin customizations.
+ * Admin CSS that Brro Core Legacy does not provide (Dutch separator labels, Yoast hiding,
+ * hidden private rows, instruction styling), plus project-specific admin customizations.
  *
  * @package Brro_Flex_Theme
  */
@@ -18,7 +19,7 @@ if (!defined('ABSPATH')) {
 add_action('admin_head', 'brro_admin_inline_styles');   
 function brro_admin_inline_styles() {
 	echo brro_get_admin_css_for_all_users();
-	// Brro editors = users with the editor role (helper from brro-core)
+	// Brro editors = the user IDs in the Brro editors setting (helper from Brro Core Legacy)
 	if (function_exists('brro_is_brro_editor') && brro_is_brro_editor(get_current_user_id())) {
 		echo brro_get_admin_css_for_editors();
 	}

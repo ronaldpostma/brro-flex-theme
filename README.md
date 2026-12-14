@@ -22,6 +22,10 @@ The primary purpose of the Brro Flex Theme is to provide a clean and efficient f
 
 The theme includes `assets/css/utilities.css` with flex, alignment, visibility and responsive `tab:` / `mob:` classes to help you implement responsive designs quickly.
 
+## Sliders
+
+The starter ships Swiper (CDN + shared init in `inc/swiper-init.php`). Each site picks one slider: Swiper, or the brro-fx slider from the Brro FX plugin (1.4.0+). When a site uses the brro-fx slider, remove the Swiper enqueue, `inc/swiper-init.php` and the Swiper CSS block.
+
 
 ## License
 

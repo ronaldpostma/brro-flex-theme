@@ -1,6 +1,7 @@
 <?php
 /**
  * Swiper shared init — dedicated file (not global-functions.php).
+ * Only on sites that use Swiper; delete this file when the site uses the brro-fx slider (see .claude/rules/09-slider.md).
  *
  * @package Brro_Flex_Theme
  */

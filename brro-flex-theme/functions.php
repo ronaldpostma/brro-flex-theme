@@ -3,7 +3,7 @@
  * Brro Flex Theme Functions
  *
  * @package Brro_Flex_Theme
- * @version 1.2.0
+ * @version 1.2.1
  */
 
 // Prevent direct access
@@ -77,7 +77,8 @@ function brro_flex_theme_enqueue_assets() {
         true
     );
 
-    // Swiper v11 — site-wide JS + shared init (see .claude/rules/09-swiper.md).
+    // Swiper v11 — site-wide JS + shared init. Default slider option: remove this block, the swiper-init.php
+    // require below and the Swiper CSS when the site uses the brro-fx slider (see .claude/rules/09-slider.md).
     wp_enqueue_script(
         'brro-swiper',
         'https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js',
@@ -107,7 +108,7 @@ remove_action( 'wp_head', 'wp_oembed_add_host_js' );
  * Other inc/ files = one feature or integration each (see comments in each file).
  */
 require_once get_template_directory() . '/inc/global-functions.php';
-require_once get_template_directory() . '/inc/swiper-init.php';
+require_once get_template_directory() . '/inc/swiper-init.php'; // Swiper sites only (see .claude/rules/09-slider.md).
 require_once get_template_directory() . '/inc/search-functions.php';
 require_once get_template_directory() . '/inc/homepage-functions.php';
 // Add more require_once lines here when you create new inc/ files for the project.

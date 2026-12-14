@@ -18,7 +18,7 @@ img {
       height: auto;
 }
 .fullwidth {
-   width: 100%;
+   width: 100%!important;
 }
 .block {
    display: block;
@@ -72,19 +72,23 @@ img {
    .only.tab:not(.mob) {
        display: none !important;
    }
+   /* Mobile content widths, centered in their parent */
    .def-width-mob {
        width: var(--def-mob)!important;
-       margin:0!important;
+       margin-left:auto!important;
+       margin-right:auto!important;
        box-sizing: border-box;
    }
    .small-width-mob {
        width: var(--small-mob)!important;
-       margin:0!important;
+       margin-left:auto!important;
+       margin-right:auto!important;
        box-sizing: border-box;
    }
    .wide-width-mob {
        width: var(--wide-mob)!important;
-       margin:0!important;
+       margin-left:auto!important;
+       margin-right:auto!important;
        box-sizing: border-box;
    }
 }
@@ -92,9 +96,9 @@ img {
 /* ========================================
    FLEX CONTAINER WRAPPERS
    ======================================== */
+/* Page wrapper; no overflow clip, so sticky elements and full-bleed slider tracks keep working */
 .brro-flex-page {
    position: relative;
-   overflow: hidden;
 }
 
 .outer-flex-wrapper {
